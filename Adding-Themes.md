@@ -31,9 +31,9 @@ A minimal blade will be:
 
 * Add a line to webpack.mix.js like:
 
-'''
+```
 .sass('resources/sass/themes/droidbuilders/theme.scss', 'public/droidbuilders/theme.css')
-'''
+```
 
 with the correct folder name substituted. 
 
