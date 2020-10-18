@@ -27,6 +27,8 @@ A minimal blade will be:
 </x-draw-layout>
 ```
 
+The div ID are the key element. These are what are updated by the jquery function run when the button is pressed.
+
 * Also, create a directory under /resources/sass/themes with the same name. In here create a theme.scss file
 
 * Add a line to webpack.mix.js like:
