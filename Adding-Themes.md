@@ -4,7 +4,7 @@ Adding a theme:
 
 A minimal blade will be:
 
-'''
+```
 <x-draw-layout :raffle="$raffle">
     <div class="w-100 p-3 h-100">
               <div class="row h-25">
@@ -25,7 +25,7 @@ A minimal blade will be:
               </div>
         </div>
 </x-draw-layout>
-'''
+```
 
 * Also, create a directory under /resources/sass/themes with the same name. In here create a theme.scss file
 
